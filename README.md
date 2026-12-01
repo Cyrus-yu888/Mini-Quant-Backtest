@@ -1,2 +1,21 @@
-# Mini-Quant-Backtest
-A mini quantitative backtesting system prototype (Dual MA)
+# Mini Quant Backtest System (Prototype)
+
+这是一个由法学背景探索者与 `tra re.` 合作开发的小型量化回测系统原型。目前已完成首次成功回测。
+
+## 📈 当前进度 (Current Status)
+- 已实现基础的数据处理与**双均线策略 (Dual Moving Average)** 逻辑。
+- 成功跑通从信号生成到绩效输出的完整回测闭环。
+- 生成了交易日志 (`trade_log.csv`) 与可视化图表。
+
+### 回测结果图表
+![资金曲线](equity_chart.png)
+![价格图](price_chart.png)
+
+## 🚀 未来规划 (Roadmap)
+作为一个结合法学背景的探索项目，未来的开发重点不仅在于提升策略收益，更在于探索技术落地时的边界：
+- [ ] 引入更多策略（如网格、动量等）。
+- [ ] **探索并加入“合规审查与风控”模块**（例如：异常交易检测、监管规则代码化）。
+- [ ] 探索用 AI 辅助分析回测结果中的合规风险。
+
+## ⚠️ 免责声明 (Disclaimer)
+本项目仅为个人学习、技术验证与交流目的，不构成任何投资建议，不接入真实资金交易。
