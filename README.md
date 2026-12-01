@@ -1,6 +1,6 @@
 # Mini Quant Backtest System (Prototype)
 
-这是一个由法学背景探索者与 `tra re.` 合作开发的小型量化回测系统原型。目前已完成首次成功回测。
+这是一个由法学背景探索者与 `Trae` 合作开发的小型量化回测系统原型。目前已完成首次成功回测。
 
 ## 📈 当前进度 (Current Status)
 - 已实现基础的数据处理与**双均线策略 (Dual Moving Average)** 逻辑。
