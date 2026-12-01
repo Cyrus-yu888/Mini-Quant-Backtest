@@ -1,0 +1,11 @@
+# 量化回测核心依赖（已在 Windows 11 + Python 3.12 实测通过）
+# 安装命令：
+#   python -m pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
+# （使用清华镜像加速，Windows 默认 pip 也可直接用，去掉 -i 即可）
+
+# 数据处理 + 计算（numpy 2.x 实测可跑；若 Windows APPLOCKER 拦截 numpy 2.x 可改为 numpy<2）
+pandas>=2.2,<3
+numpy>=1.24,<3
+
+# 绘图（保存 PNG，不弹 GUI 窗口）
+matplotlib>=3.7,<4
