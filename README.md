@@ -105,6 +105,34 @@ The point was never the number. The point is that the number can be trusted.</p>
 
 <br/>
 
+
+---
+
+<div align="center">
+
+<br/>
+
+<p><sub>RESULTS LOG</sub></p>
+
+<table>
+<tr><th align="center">Run</th><th align="center">Strategy</th><th align="center">Period</th><th align="center">Return</th><th align="center">Max Drawdown</th><th align="center">Trades</th></tr>
+<tr><td align="center">001</td><td align="center">MA5 × MA20</td><td align="center">2023</td><td align="center">-17.24%</td><td align="center">-21.70%</td><td align="center">8</td></tr>
+<tr><td align="center">002</td><td align="center">—</td><td align="center">—</td><td align="center">—</td><td align="center">—</td><td align="center">—</td></tr>
+</table>
+
+<p><sub>RUN 001 IS THE FIRST AND ONLY COMPLETED TEST SO FAR.<br/>
+FUTURE RUNS AND CHARTS WILL BE ADDED HERE, ONE ROW AT A TIME.</sub></p>
+
+<br/>
+
+</div>
+
+---
+
+<div align="center">
+
+<br/>
+
 <details>
 <summary><sub>THE ELEVEN RULES — TAP TO EXPAND</sub></summary>
 <br/>
