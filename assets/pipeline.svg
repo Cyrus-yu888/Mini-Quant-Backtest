@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220">
+<defs><linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#30a14e"/><stop offset="1" stop-color="#64d2ff"/></linearGradient></defs>
+<rect width="1200" height="220" fill="#0b0e14"/>
+<line x1="150" y1="90" x2="1050" y2="90" stroke="#2c2c2e" stroke-width="2"/>
+<line x1="150" y1="90" x2="1050" y2="90" stroke="url(#l)" stroke-width="2" stroke-dasharray="12 14"><animate attributeName="stroke-dashoffset" values="260;0" dur="6s" repeatCount="indefinite"/></line>
+<g font-family="-apple-system,Helvetica Neue,Arial,sans-serif" text-anchor="middle">
+<circle cx="150" cy="90" r="7" fill="#f5f5f7"/><text x="150" y="140" font-size="22" fill="#f5f5f7">Data</text><text x="150" y="168" font-size="14" fill="#8e8e93">DAILY BARS</text>
+<circle cx="450" cy="90" r="7" fill="#30a14e"><animate attributeName="r" values="7;11;7" dur="2.4s" repeatCount="indefinite"/></circle><text x="450" y="140" font-size="22" fill="#f5f5f7">Signal</text><text x="450" y="168" font-size="14" fill="#8e8e93">AT CLOSE · T</text>
+<circle cx="750" cy="90" r="7" fill="#64d2ff"><animate attributeName="r" values="7;11;7" dur="2.4s" begin="0.8s" repeatCount="indefinite"/></circle><text x="750" y="140" font-size="22" fill="#f5f5f7">Execution</text><text x="750" y="168" font-size="14" fill="#8e8e93">AT OPEN · T+1</text>
+<circle cx="1050" cy="90" r="7" fill="#f5f5f7"/><text x="1050" y="140" font-size="22" fill="#f5f5f7">Audit</text><text x="1050" y="168" font-size="14" fill="#8e8e93">EVERY TRADE</text>
+</g></svg>
