@@ -27,6 +27,8 @@ and no future information ever leaks into the past.</p>
 
 <p><sub>HOW IT WORKS</sub></p>
 
+<p><img src="assets/pipeline.svg" width="100%" alt="Data to signal to execution to audit" /></p>
+
 <table>
 <tr>
 <td align="center" width="25%"><h3>Data</h3><sub>DAILY BARS IN</sub></td>
@@ -100,6 +102,18 @@ The point was never the number. The point is that the number can be trusted.</p>
 ---
 
 <div align="center">
+
+<br/>
+
+<details>
+<summary><sub>THE ELEVEN RULES — TAP TO EXPAND</sub></summary>
+<br/>
+<p>Signals are generated at the close and executed at the next open.<br/>
+The shift happens once, in one place. No same-bar fills.<br/>
+Every trade records its signal date and trade date.<br/>
+Costs and slippage assumptions are stated, not hidden.<br/>
+Results are reported with drawdown, never return alone.</p>
+</details>
 
 <br/>
 
