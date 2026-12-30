@@ -1,21 +1,124 @@
-# Mini Quant Backtest System (Prototype)
+<div align="center">
 
-这是一个由法学背景探索者与 Trae 合作开发的小型量化回测系统原型。目前已完成首次成功回测。
+<br/>
+<br/>
 
-## 📈 当前进度 (Current Status)
-- 已实现基础的数据处理与**双均线策略 (Dual Moving Average)** 逻辑。
-- 成功跑通从信号生成到绩效输出的完整回测闭环。
-- 生成了交易日志 (`trade_log.csv`) 与可视化图表。
+<p><sub>QUANTITATIVE BACKTESTING &nbsp;·&nbsp; PYTHON</sub></p>
 
-### 回测结果图表
-![资金曲线](equity_chart.png)
-![价格图](price_chart.png)
+<h1>Mini-Quant-Backtest</h1>
 
-## 🚀 未来规划 (Roadmap)
-作为一个结合法学背景的探索项目，未来的开发重点不仅在于提升策略收益，更在于探索技术落地时的边界：
-- [ ] 引入更多策略（如网格、动量等）。
-- [ ] **探索并加入“合规审查与风控”模块**（例如：异常交易检测、监管规则代码化）。
-- [ ] 探索用 AI 辅助分析回测结果中的合规风险。
+<h3>Signals at close. Execution at open.<br/>No exceptions.</h3>
 
-## ⚠️ 免责声明 (Disclaimer)
-本项目仅为个人学习、技术验证与交流目的，不构成任何投资建议，不接入真实资金交易。
+<p>A dual moving-average backtesting system built by a law-background<br/>
+explorer — where every rule is written down, frozen, and audited,<br/>
+and no future information ever leaks into the past.</p>
+
+<p><sub>MA5 × MA20 &nbsp;·&nbsp; T+1 EXECUTION &nbsp;·&nbsp; ANTI-LOOKAHEAD BY DESIGN</sub></p>
+
+<br/>
+
+</div>
+
+---
+
+<div align="center">
+
+<br/>
+
+<p><sub>HOW IT WORKS</sub></p>
+
+<table>
+<tr>
+<td align="center" width="25%"><h3>Data</h3><sub>DAILY BARS IN</sub></td>
+<td align="center" width="25%"><h3>Signal</h3><sub>MA5 CROSSES MA20<br/>AT TODAY'S CLOSE</sub></td>
+<td align="center" width="25%"><h3>Execution</h3><sub>TOMORROW'S OPEN<br/>NEVER SOONER</sub></td>
+<td align="center" width="25%"><h3>Audit</h3><sub>EVERY TRADE TRACED<br/>TO ITS SIGNAL DATE</sub></td>
+</tr>
+</table>
+
+<br/>
+
+</div>
+
+---
+
+<div align="center">
+
+<br/>
+
+<p><sub>THE RULES</sub></p>
+
+<h3>One shift. One place.</h3>
+<p>The anti-lookahead shift happens exactly once, in exactly one module.<br/>
+Eleven rules, frozen and audited before results are trusted.</p>
+
+<h3>Every trade has a paper trail.</h3>
+<p>The trade log pairs each <code>signal_date</code> with its <code>trade_date</code>,<br/>
+so misalignment can be caught, not debated.</p>
+
+<h3>Bad numbers stay.</h3>
+<p>Drawdowns are reported exactly as they are.<br/>
+A backtest that only shows wins is marketing.</p>
+
+<br/>
+
+</div>
+
+---
+
+<div align="center">
+
+<br/>
+
+<p><sub>FIRST BACKTEST · 2023 SIMULATED SERIES</sub></p>
+
+<table>
+<tr>
+<td align="center" width="25%"><h2>-17.24%</h2><sub>TOTAL RETURN</sub></td>
+<td align="center" width="25%"><h2>-21.70%</h2><sub>MAX DRAWDOWN</sub></td>
+<td align="center" width="25%"><h2>8</h2><sub>TRADES</sub></td>
+<td align="center" width="25%"><h2>¥82,764</h2><sub>FINAL EQUITY / ¥100,000</sub></td>
+</tr>
+</table>
+
+<p>A falling market, a trend-following rule, and an honest result.<br/>
+The point was never the number. The point is that the number can be trusted.</p>
+
+<br/>
+
+<img src="equity_chart.png" width="88%" alt="Equity curve" />
+
+<br/>
+<br/>
+
+<img src="price_chart.png" width="88%" alt="Price and moving averages" />
+
+<br/>
+
+</div>
+
+---
+
+<div align="center">
+
+<br/>
+
+<p><sub>ROADMAP</sub></p>
+
+<p>More strategies — grid, momentum.<br/>
+A compliance and risk layer: abnormal-trade detection,<br/>
+regulatory rules expressed as code.<br/>
+AI-assisted review of backtest results for compliance risk.</p>
+
+<br/>
+
+<p><sub>PYTHON &nbsp;·&nbsp; PANDAS &nbsp;·&nbsp; NUMPY &nbsp;·&nbsp; MATPLOTLIB</sub></p>
+
+<br/>
+
+<p><sub>FOR LEARNING AND TECHNICAL VALIDATION ONLY. NOT INVESTMENT ADVICE.<br/>NO REAL FUNDS ARE TRADED.</sub></p>
+
+<br/>
+<br/>
+
+</div>
