@@ -15,6 +15,8 @@ and no future information ever leaks into the past.</p>
 
 <p><sub>MA5 × MA20 &nbsp;·&nbsp; T+1 EXECUTION &nbsp;·&nbsp; ANTI-LOOKAHEAD BY DESIGN</sub></p>
 
+<p><sub><a href="#how-it-works">HOW IT WORKS</a> &nbsp;·&nbsp; <a href="#the-rules">THE RULES</a> &nbsp;·&nbsp; <a href="#first-backtest">FIRST BACKTEST</a> &nbsp;·&nbsp; <a href="#results-log">RESULTS LOG</a> &nbsp;·&nbsp; <a href="#roadmap">ROADMAP</a></sub></p>
+
 <br/>
 
 </div>
@@ -25,7 +27,7 @@ and no future information ever leaks into the past.</p>
 
 <br/>
 
-<p><sub>HOW IT WORKS</sub></p>
+<p id="how-it-works"><sub>HOW IT WORKS</sub></p>
 
 <p><img src="assets/pipeline.svg" width="100%" alt="Data to signal to execution to audit" /></p>
 
@@ -48,7 +50,19 @@ and no future information ever leaks into the past.</p>
 
 <br/>
 
-<p><sub>THE RULES</sub></p>
+
+```mermaid
+flowchart LR
+    A[Daily bars] --> B{MA5 crosses MA20<br/>at close T?}
+    B -- Golden cross --> C[Buy at open T+1]
+    B -- Death cross --> D[Sell at open T+1]
+    B -- No cross --> E[Hold]
+    C --> F[Trade log<br/>signal_date + trade_date]
+    D --> F
+    F --> G[Audit]
+```
+
+<p id="the-rules"><sub>THE RULES</sub></p>
 
 <h3>One shift. One place.</h3>
 <p>The anti-lookahead shift happens exactly once, in exactly one module.<br/>
@@ -72,7 +86,7 @@ A backtest that only shows wins is marketing.</p>
 
 <br/>
 
-<p><sub>FIRST BACKTEST · 2023 SIMULATED SERIES</sub></p>
+<p id="first-backtest"><sub>FIRST BACKTEST · 2023 SIMULATED SERIES</sub></p>
 
 <table>
 <tr>
@@ -112,7 +126,7 @@ The point was never the number. The point is that the number can be trusted.</p>
 
 <br/>
 
-<p><sub>RESULTS LOG</sub></p>
+<p id="results-log"><sub>RESULTS LOG</sub></p>
 
 <table>
 <tr><th align="center">Run</th><th align="center">Strategy</th><th align="center">Period</th><th align="center">Return</th><th align="center">Max Drawdown</th><th align="center">Trades</th></tr>
@@ -145,7 +159,7 @@ Results are reported with drawdown, never return alone.</p>
 
 <br/>
 
-<p><sub>ROADMAP</sub></p>
+<p id="roadmap"><sub>ROADMAP</sub></p>
 
 <p>More strategies — grid, momentum.<br/>
 A compliance and risk layer: abnormal-trade detection,<br/>
@@ -157,6 +171,9 @@ AI-assisted review of backtest results for compliance risk.</p>
 <p><sub>PYTHON &nbsp;·&nbsp; PANDAS &nbsp;·&nbsp; NUMPY &nbsp;·&nbsp; MATPLOTLIB</sub></p>
 
 <br/>
+
+<p><a href="https://github.com/Cyrus-yu888/Mini-Quant-Backtest/stargazers"><img src="https://img.shields.io/github/stars/Cyrus-yu888/Mini-Quant-Backtest?style=flat-square&color=30a14e&label=Star" alt="Star" /></a>
+<a href="https://github.com/Cyrus-yu888/Mini-Quant-Backtest/issues"><img src="https://img.shields.io/badge/Ask_a_question-Issues-8e8e93?style=flat-square" alt="Issues" /></a></p>
 
 <p><sub>FOR LEARNING AND TECHNICAL VALIDATION ONLY. NOT INVESTMENT ADVICE.<br/>NO REAL FUNDS ARE TRADED.</sub></p>
 
